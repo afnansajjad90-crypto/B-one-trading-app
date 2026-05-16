@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing — QUICKSTRIKE Capital</title>
+  <meta name="description" content="Select your evaluation plan. Quickstrike Evaluation Pricing for 1-Step and 2-Step challenges.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ======== TICKER TAPE ======== -->
+  <div class="ticker" role="marquee" aria-label="Live market ticker">
+    <div class="ticker__track" id="ticker-track">
+      <!-- JS populates this -->
+    </div>
+  </div>
+
+  <!-- ======== NAVIGATION ======== -->
+  <nav class="nav" id="main-nav" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" id="nav-logo">QUICKSTRIKE</a>
+      <div class="nav__links" id="nav-links">
+        <a href="index.html#challenges" class="nav__link">Challenges</a>
+        <a href="#pricing" class="nav__link nav__link--active">Pricing</a>
+        <a href="index.html#rules" class="nav__link">Rules</a>
+        <a href="news.html" class="nav__link">Economic Calendar</a>
+      </div>
+      <div class="nav__actions" id="nav-actions">
+        <a href="login.html" class="btn btn--outline" id="login-btn">Login</a>
+        <a href="#pricing" class="btn btn--primary" id="join-btn">Join Challenge</a>
+      </div>
+      <button class="nav__toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ======== MOBILE MENU ======== -->
+  <div class="nav__mobile" id="mobile-menu" role="dialog" aria-label="Mobile navigation">
+    <a href="index.html#challenges" class="nav__link">Challenges</a>
+    <a href="#pricing" class="nav__link nav__link--active">Pricing</a>
+    <a href="index.html#rules" class="nav__link">Rules</a>
+    <a href="news.html" class="nav__link">Economic Calendar</a>
+    <div class="nav__actions-m">
+      <a href="login.html" class="btn btn--outline">Login</a>
+      <a href="#pricing" class="btn btn--primary">Join Challenge</a>
+    </div>
+  </div>
+
+  <!-- ======== MAIN CONTENT ======== -->
+  <main class="main">
+    
+    <!-- ---- Pricing Section ---- -->
+    <section class="pricing reveal is-visible" id="pricing" aria-label="Account pricing and evaluations" style="padding-top: 80px;">
+      <div class="pricing__header">
+        <h1 class="pricing__title">Choose Your <span class="text-primary">Capital</span></h1>
+        <p class="pricing__sub">Select the account size that matches your ambitions. High-performance trading starts with the right foundation.</p>
+        
+        <!-- Toggle Switcher -->
+        <div class="pricing-switcher">
+          <button class="pricing-switcher__btn pricing-switcher__btn--active" data-type="1step">1-Step Evaluation</button>
+          <button class="pricing-switcher__btn" data-type="2step">2-Step Evaluation</button>
+          <div class="pricing-switcher__indicator"></div>
+        </div>
+      </div>
+
+      <div class="pricing__grid" id="pricing-grid">
+        <!-- 5K Card -->
+        <article class="pricing-card" data-tier="5k">
+          <div class="pricing-card__header">
+            <h3 class="pricing-card__tier">Elite Trader</h3>
+            <div class="pricing-card__balance">$5,000</div>
+          </div>
+          <div class="pricing-card__price-wrap">
+            <span class="pricing-card__price">$49</span>
+            <span class="pricing-card__refundable">100% Refundable</span>
+          </div>
+          <ul class="pricing-card__specs">
+            <li><span>Profit Target</span><strong class="spec-target">10%</strong></li>
+            <li><span>Daily Drawdown</span><strong class="spec-daily">4%</strong></li>
+            <li><span>Max Drawdown</span><strong class="spec-max">8%</strong></li>
+            <li><span>Profit Split</span><strong>Up to 90%</strong></li>
+            <li><span>Minimum Days</span><strong>0 Days</strong></li>
+          </ul>
+          <button class="btn btn--primary pricing-card__cta">Join Challenge</button>
+        </article>
+
+        <!-- 10K Card -->
+        <article class="pricing-card" data-tier="10k">
+          <div class="pricing-card__header">
+            <h3 class="pricing-card__tier">Elite Trader</h3>
+            <div class="pricing-card__balance">$10,000</div>
+          </div>
+          <div class="pricing-card__price-wrap">
+            <span class="pricing-card__price">$99</span>
+            <span class="pricing-card__refundable">100% Refundable</span>
+          </div>
+          <ul class="pricing-card__specs">
+            <li><span>Profit Target</span><strong class="spec-target">10%</strong></li>
+            <li><span>Daily Drawdown</span><strong class="spec-daily">4%</strong></li>
+            <li><span>Max Drawdown</span><strong class="spec-max">8%</strong></li>
+            <li><span>Profit Split</span><strong>Up to 90%</strong></li>
+            <li><span>Minimum Days</span><strong>0 Days</strong></li>
+          </ul>
+          <button class="btn btn--primary pricing-card__cta">Join Challenge</button>
+        </article>
+
+        <!-- 25K Card -->
+        <article class="pricing-card" data-tier="25k">
+          <div class="pricing-card__header">
+            <h3 class="pricing-card__tier">Elite Trader</h3>
+            <div class="pricing-card__balance">$25,000</div>
+          </div>
+          <div class="pricing-card__price-wrap">
+            <span class="pricing-card__price">$199</span>
+            <span class="pricing-card__refundable">100% Refundable</span>
+          </div>
+          <ul class="pricing-card__specs">
+            <li><span>Profit Target</span><strong class="spec-target">10%</strong></li>
+            <li><span>Daily Drawdown</span><strong class="spec-daily">4%</strong></li>
+            <li><span>Max Drawdown</span><strong class="spec-max">8%</strong></li>
+            <li><span>Profit Split</span><strong>Up to 90%</strong></li>
+            <li><span>Minimum Days</span><strong>0 Days</strong></li>
+          </ul>
+          <button class="btn btn--primary pricing-card__cta">Join Challenge</button>
+        </article>
+
+        <!-- 50K Card (Best Value) -->
+        <article class="pricing-card pricing-card--highlight" data-tier="50k">
+          <div class="pricing-card__badge">Best Value</div>
+          <div class="pricing-card__header">
+            <h3 class="pricing-card__tier">Elite Trader</h3>
+            <div class="pricing-card__balance">$50,000</div>
+          </div>
+          <div class="pricing-card__price-wrap">
+            <span class="pricing-card__price">$299</span>
+            <span class="pricing-card__refundable">100% Refundable</span>
+          </div>
+          <ul class="pricing-card__specs">
+            <li><span>Profit Target</span><strong class="spec-target">10%</strong></li>
+            <li><span>Daily Drawdown</span><strong class="spec-daily">4%</strong></li>
+            <li><span>Max Drawdown</span><strong class="spec-max">8%</strong></li>
+            <li><span>Profit Split</span><strong>Up to 90%</strong></li>
+            <li><span>Minimum Days</span><strong>0 Days</strong></li>
+          </ul>
+          <button class="btn btn--primary pricing-card__cta">Join Challenge</button>
+        </article>
+
+        <!-- 100K Card -->
+        <article class="pricing-card" data-tier="100k">
+          <div class="pricing-card__header">
+            <h3 class="pricing-card__tier">Elite Trader</h3>
+            <div class="pricing-card__balance">$100,000</div>
+          </div>
+          <div class="pricing-card__price-wrap">
+            <span class="pricing-card__price">$499</span>
+            <span class="pricing-card__refundable">100% Refundable</span>
+          </div>
+          <ul class="pricing-card__specs">
+            <li><span>Profit Target</span><strong class="spec-target">10%</strong></li>
+            <li><span>Daily Drawdown</span><strong class="spec-daily">4%</strong></li>
+            <li><span>Max Drawdown</span><strong class="spec-max">8%</strong></li>
+            <li><span>Profit Split</span><strong>Up to 90%</strong></li>
+            <li><span>Minimum Days</span><strong>0 Days</strong></li>
+          </ul>
+          <button class="btn btn--primary pricing-card__cta">Join Challenge</button>
+        </article>
+      </div>
+
+      <div class="pricing__footer">
+        <p class="pricing__refund-note">100% Refundable fee with your first payout.</p>
+        <a href="index.html#rules" class="pricing__comparison-link">View Full Comparison & Rules</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======== FOOTER ======== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">QUICKSTRIKE CAPITAL</div>
+        <div class="footer__links">
+          <a href="#" class="footer__link">Terms</a>
+          <a href="#" class="footer__link">Privacy</a>
+          <a href="#" class="footer__link">Risk Disclosure</a>
+          <a href="#" class="footer__link">Status</a>
+        </div>
+      </div>
+      <p class="footer__copy">&copy; 2024 QUICKSTRIKE CAPITAL. HIGH-RISK INVESTMENT WARNING: Trading derivatives carries a high level of risk to your capital and you should only trade with money you can afford to lose.</p>
+    </div>
+  </footer>
+
+  <!-- ======== THEME TOGGLE ======== -->
+  <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+    <span id="theme-icon">🌙</span>
+  </button>
+
+  <script src="app.js"></script>
+</body>
+</html>

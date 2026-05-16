@@ -1,0 +1,1230 @@
+<html><head><meta charset="utf-8"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "error-container": "#ffdad6",
+                "surface-tint": "#705d00",
+                "on-error-container": "#93000a",
+                "on-tertiary-fixed-variant": "#474746",
+                "on-background": "#1a1c1c",
+                "on-surface": "#1a1c1c",
+                "surface-container-low": "#f3f3f4",
+                "primary": "#705d00",
+                "inverse-primary": "#e9c400",
+                "on-tertiary": "#ffffff",
+                "on-secondary-fixed-variant": "#8e1300",
+                "surface-variant": "#e2e2e2",
+                "on-tertiary-fixed": "#1c1b1b",
+                "on-primary-fixed-variant": "#544600",
+                "tertiary-container": "#dcd9d9",
+                "primary-fixed-dim": "#e9c400",
+                "primary-fixed": "#ffe16d",
+                "on-tertiary-container": "#605f5e",
+                "secondary-fixed": "#ffdad3",
+                "secondary": "#b51c00",
+                "surface-bright": "#f9f9f9",
+                "tertiary-fixed": "#e5e2e1",
+                "surface-container": "#eeeeee",
+                "surface-container-highest": "#e2e2e2",
+                "on-primary": "#ffffff",
+                "on-primary-container": "#705e00",
+                "surface-dim": "#dadada",
+                "surface-container-lowest": "#ffffff",
+                "on-secondary": "#ffffff",
+                "inverse-on-surface": "#f0f1f1",
+                "on-secondary-container": "#fffbff",
+                "background": "#f9f9f9",
+                "on-error": "#ffffff",
+                "secondary-fixed-dim": "#ffb4a5",
+                "inverse-surface": "#2f3131",
+                "error": "#ba1a1a",
+                "primary-container": "#ffd700",
+                "surface-container-high": "#e8e8e8",
+                "surface": "#f9f9f9",
+                "on-surface-variant": "#4d4732",
+                "tertiary-fixed-dim": "#c8c6c5",
+                "tertiary": "#5f5e5e",
+                "secondary-container": "#dc3214",
+                "outline-variant": "#d0c6ab",
+                "outline": "#7e775f",
+                "on-primary-fixed": "#221b00",
+                "on-secondary-fixed": "#3e0400"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "stack-xl": "64px",
+                "stack-xs": "8px",
+                "container-max": "1440px",
+                "gutter": "24px",
+                "stack-md": "24px",
+                "margin-page": "48px",
+                "base": "4px"
+        },
+        "fontFamily": {
+                "label-bold": ["Inter"],
+                "label-sm": ["Inter"],
+                "headline-xl": ["Space Grotesk"],
+                "headline-md": ["Space Grotesk"],
+                "body-md": ["Inter"],
+                "body-lg": ["Inter"],
+                "headline-lg": ["Space Grotesk"]
+        },
+        "fontSize": {
+                "label-bold": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                "label-sm": ["12px", {"lineHeight": "1", "fontWeight": "500"}],
+                "headline-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+        }
+      },
+    },
+  }
+</script>
+<style>
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    display: inline-block;
+    vertical-align: middle;
+  }
+  .glass-card {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(20px);
+    border: 1px solid #E0E0E0;
+  }
+  .ticker-wrap {
+    overflow: hidden;
+    white-space: nowrap;
+  }
+  .ticker-content {
+    display: inline-block;
+    animation: ticker 30s linear infinite;
+  }
+  @keyframes ticker {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+</style>
+</head><body class="bg-surface font-body-md text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- Ticker Tape -->
+<div class="w-full bg-inverse-surface py-2 ticker-wrap border-b border-outline/20">
+<div class="ticker-content flex gap-8">
+<span class="font-label-bold text-label-bold text-primary-container uppercase">BTC/USD +2.45%</span>
+<span class="font-label-bold text-label-bold text-on-tertiary uppercase">EUR/USD -0.12%</span>
+<span class="font-label-bold text-label-bold text-primary-container uppercase">XAU/USD +1.08%</span>
+<span class="font-label-bold text-label-bold text-on-tertiary uppercase">ETH/USD +5.20%</span>
+<span class="font-label-bold text-label-bold text-primary-container uppercase">GBP/JPY -0.45%</span>
+<span class="font-label-bold text-label-bold text-on-tertiary uppercase">NAS100 +0.89%</span>
+<!-- Duplicated for seamless scroll -->
+<span class="font-label-bold text-label-bold text-primary-container uppercase">BTC/USD +2.45%</span>
+<span class="font-label-bold text-label-bold text-on-tertiary uppercase">EUR/USD -0.12%</span>
+<span class="font-label-bold text-label-bold text-primary-container uppercase">XAU/USD +1.08%</span>
+<span class="font-label-bold text-label-bold text-on-tertiary uppercase">ETH/USD +5.20%</span>
+<span class="font-label-bold text-label-bold text-primary-container uppercase">GBP/JPY -0.45%</span>
+<span class="font-label-bold text-label-bold text-on-tertiary uppercase">NAS100 +0.89%</span>
+</div>
+</div>
+<!-- Header -->
+<nav class="bg-white/80 dark:bg-black/80 backdrop-blur-lg flex justify-between items-center w-full px-6 py-4 docked full-width top-0 border-b border-slate-200 dark:border-slate-800">
+<div class="text-2xl font-black text-slate-900 dark:text-white italic font-space-grotesk tracking-tighter uppercase">QUICKSTRIKE</div>
+<div class="hidden md:flex gap-8 items-center">
+<a id="nav-challenges" class="font-space-grotesk tracking-tighter uppercase font-bold text-slate-900 dark:text-yellow-400 border-b-2 border-yellow-400 pb-1 hover:text-yellow-500 transition-colors duration-100 active:scale-95 transition-transform cursor-pointer">Challenges</a>
+<a id="nav-pricing" class="font-space-grotesk tracking-tighter uppercase font-bold text-slate-500 dark:text-slate-400 hover:text-yellow-500 transition-colors duration-100 active:scale-95 transition-transform cursor-pointer">Pricing</a>
+<a id="nav-rules" class="font-space-grotesk tracking-tighter uppercase font-bold text-slate-500 dark:text-slate-400 hover:text-yellow-500 transition-colors duration-100 active:scale-95 transition-transform cursor-pointer">Rules</a>
+<a href="news.html" id="nav-news" class="font-space-grotesk tracking-tighter uppercase font-bold text-slate-500 dark:text-slate-400 hover:text-yellow-500 transition-colors duration-100 active:scale-95 transition-transform cursor-pointer">NEWS FACTORY</a>
+</div>
+<div class="flex gap-4">
+<a href="login.html" id="btn-login" class="font-space-grotesk tracking-tighter uppercase font-bold px-6 py-2 border-2 border-slate-900 text-slate-900 hover:bg-slate-900 hover:text-white transition-all inline-block">Login</a>
+<a href="careers.html" target="_blank" class="font-space-grotesk tracking-tighter uppercase font-bold px-6 py-2 bg-primary-container text-on-primary-container hover:bg-primary transition-all active:scale-95 inline-block">JOIN THE TEAM</a>
+</div>
+</nav>
+<main class="max-w-[1440px] mx-auto px-12 py-16">
+<div id="challenges-view" class="view-content active">
+<!-- Hero Section -->
+<header class="mb-12 max-w-4xl">
+<h1 class="font-headline-xl text-headline-xl text-on-surface mb-6 uppercase">Elite <span class="text-primary">Challenges</span></h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+        Select your tier. From Starter to Elite, we provide the capital; you provide the discipline.
+      </p>
+</header>
+
+<!-- Challenge List View -->
+<div class="space-y-6">
+  <!-- Starter Tier -->
+  <div class="glass-card p-8 flex flex-col md:flex-row justify-between items-center gap-8 border-l-8 border-l-slate-400 hover:bg-slate-50 transition-all group">
+    <div class="flex-1">
+      <div class="flex items-center gap-4 mb-2">
+        <span class="bg-slate-200 text-slate-700 px-3 py-1 font-label-bold text-[10px] uppercase">Tier 01</span>
+        <h3 class="font-headline-md text-headline-md uppercase">Starter Challenge</h3>
+      </div>
+      <p class="text-on-surface-variant font-body-md">The perfect entry point for consistent traders seeking initial funding.</p>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 px-8 border-x border-outline/20">
+      <div class="text-center">
+        <p class="text-[10px] font-label-bold uppercase text-on-surface-variant mb-1">Account Size</p>
+        <p class="font-headline-md text-primary">$10,000</p>
+      </div>
+      <div class="text-center">
+        <p class="text-[10px] font-label-bold uppercase text-on-surface-variant mb-1">Profit Target</p>
+        <p class="font-headline-md">8%</p>
+      </div>
+      <div class="text-center">
+        <p class="text-[10px] font-label-bold uppercase text-on-surface-variant mb-1">Max Drawdown</p>
+        <p class="font-headline-md">5%</p>
+      </div>
+      <div class="text-center">
+        <p class="text-[10px] font-label-bold uppercase text-on-surface-variant mb-1">Trading Period</p>
+        <p class="font-headline-md">Unlimited</p>
+      </div>
+    </div>
+    <a href="pricing.html" class="px-8 py-4 bg-on-surface text-on-primary font-label-bold uppercase hover:bg-primary-container hover:text-on-primary-container transition-all text-center">Select Challenge</a>
+  </div>
+
+  <!-- Pro Tier -->
+  <div class="glass-card p-8 flex flex-col md:flex-row justify-between items-center gap-8 border-l-8 border-l-primary-container bg-primary-container/5 hover:bg-primary-container/10 transition-all group">
+    <div class="flex-1">
+      <div class="flex items-center gap-4 mb-2">
+        <span class="bg-primary-container text-on-primary-container px-3 py-1 font-label-bold text-[10px] uppercase">Most Popular</span>
+        <h3 class="font-headline-md text-headline-md uppercase">Pro Challenge</h3>
+      </div>
+      <p class="text-on-surface-variant font-body-md">Designed for experienced participants ready to manage significant capital.</p>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 px-8 border-x border-outline/20">
+      <div class="text-center">
+        <p class="text-[10px] font-label-bold uppercase text-on-surface-variant mb-1">Account Size</p>
+        <p class="font-headline-md text-primary">$50,000</p>
+      </div>
+      <div class="text-center">
+        <p class="text-[10px] font-label-bold uppercase text-on-surface-variant mb-1">Profit Target</p>
+        <p class="font-headline-md">10%</p>
+      </div>
+      <div class="text-center">
+        <p class="text-[10px] font-label-bold uppercase text-on-surface-variant mb-1">Max Drawdown</p>
+        <p class="font-headline-md">5%</p>
+      </div>
+      <div class="text-center">
+        <p class="text-[10px] font-label-bold uppercase text-on-surface-variant mb-1">Trading Period</p>
+        <p class="font-headline-md">Unlimited</p>
+      </div>
+    </div>
+    <a href="pricing.html" class="px-8 py-4 bg-primary text-white font-label-bold uppercase hover:bg-on-surface transition-all text-center">Select Challenge</a>
+  </div>
+
+  <!-- Elite Tier -->
+  <div class="glass-card p-8 flex flex-col md:flex-row justify-between items-center gap-8 border-l-8 border-l-on-surface hover:bg-slate-50 transition-all group">
+    <div class="flex-1">
+      <div class="flex items-center gap-4 mb-2">
+        <span class="bg-on-surface text-on-primary px-3 py-1 font-label-bold text-[10px] uppercase">Elite Tier</span>
+        <h3 class="font-headline-md text-headline-md uppercase">Elite Challenge</h3>
+      </div>
+      <p class="text-on-surface-variant font-body-md">For master traders managing institutional-sized portfolios.</p>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 px-8 border-x border-outline/20">
+      <div class="text-center">
+        <p class="text-[10px] font-label-bold uppercase text-on-surface-variant mb-1">Account Size</p>
+        <p class="font-headline-md text-primary">$200,000</p>
+      </div>
+      <div class="text-center">
+        <p class="text-[10px] font-label-bold uppercase text-on-surface-variant mb-1">Profit Target</p>
+        <p class="font-headline-md">12%</p>
+      </div>
+      <div class="text-center">
+        <p class="text-[10px] font-label-bold uppercase text-on-surface-variant mb-1">Max Drawdown</p>
+        <p class="font-headline-md">6%</p>
+      </div>
+      <div class="text-center">
+        <p class="text-[10px] font-label-bold uppercase text-on-surface-variant mb-1">Trading Period</p>
+        <p class="font-headline-md">Unlimited</p>
+      </div>
+    </div>
+    <a href="pricing.html" class="px-8 py-4 bg-on-surface text-on-primary font-label-bold uppercase hover:bg-primary-container hover:text-on-primary-container transition-all text-center">Select Challenge</a>
+  </div>
+</div>
+</div>
+<!-- Comparison Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-stretch">
+<!-- Section 1: The 1-Step Evaluation -->
+<div class="glass-card p-10 flex flex-col relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4">
+<span class="bg-primary-container text-on-primary-container px-4 py-1 font-label-bold text-label-bold uppercase">Aggressive Speed</span>
+</div>
+<div class="mb-8 flex items-center gap-4">
+<div class="w-16 h-16 bg-on-surface text-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined !text-4xl" data-icon="bolt" data-weight="fill">bolt</span>
+</div>
+<div>
+<h2 class="font-headline-lg text-headline-lg uppercase leading-none">The 1-Step</h2>
+<p class="font-label-bold text-label-bold text-on-surface-variant uppercase tracking-widest mt-2">Single Phase Execution</p>
+</div>
+</div>
+<p class="font-body-md text-body-md mb-8 text-on-surface-variant">
+          Optimized for experienced traders who want to access capital immediately. One single target, no minimum days, maximum intensity.
+        </p>
+<div class="space-y-4 mb-10">
+<div class="flex justify-between items-center py-4 border-b border-outline-variant">
+<span class="font-label-bold text-label-bold uppercase">Profit Target</span>
+<span class="font-headline-md text-headline-md text-primary">10%</span>
+</div>
+<div class="flex justify-between items-center py-4 border-b border-outline-variant">
+<span class="font-label-bold text-label-bold uppercase">Max Daily Loss</span>
+<span class="font-headline-md text-headline-md">3%</span>
+</div>
+<div class="flex justify-between items-center py-4 border-b border-outline-variant">
+<span class="font-label-bold text-label-bold uppercase">Max Overall Loss</span>
+<span class="font-headline-md text-headline-md">6%</span>
+</div>
+<div class="flex justify-between items-center py-4 border-b border-outline-variant">
+<span class="font-label-bold text-label-bold uppercase">Min Trading Days</span>
+<span class="font-headline-md text-headline-md">0</span>
+</div>
+</div>
+<img class="w-full h-48 object-cover grayscale brightness-110 mb-8 border border-outline" data-alt="A macro close-up of a high-tech digital trading interface showing rapid data movement and sharp geometric financial charts. The image is dominated by a clean white and light grey aesthetic with bright yellow accents highlighting key data points. The lighting is crisp and modern, reflecting a sense of high-stakes precision and rapid execution in a professional financial environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9ZhynWCoJW2yrTJOCAxiR5GFFghgj93qA0B1khXWjJBA5L5174VS6nK7Rn7sKC4wOL2vbn2hw4onY24k3J6ITIIKd7KMJ3nsOglthay0fwy2Nm92COp1DQIyPlySNsSuCAfBYNCRgBvQXxltg19sk56wIjZlqf6gOKjpZI4c1dWb7AjS1iXG292rYsjmJEQwNfgYUPdHoEPR5FrT_zM8AWvKTRwyQSMI3DqUazFj6e-VrWIVPzvFDSTqWIm0SCpHFgWsweGQ6bUUN"/>
+<a href="pricing.html" class="w-full py-5 bg-on-surface text-on-primary font-label-bold text-label-bold uppercase hover:bg-primary-container hover:text-on-primary-container transition-all text-center block">Start 1-Step Challenge</a>
+</div>
+<!-- Section 2: The 2-Step Evaluation -->
+<div class="glass-card p-10 flex flex-col relative overflow-hidden bg-white">
+<div class="absolute top-0 right-0 p-4">
+<span class="bg-surface-variant text-on-surface-variant px-4 py-1 font-label-bold text-label-bold uppercase">Strategic Mastery</span>
+</div>
+<div class="mb-8 flex items-center gap-4">
+<div class="w-16 h-16 border-2 border-on-surface text-on-surface flex items-center justify-center">
+<span class="material-symbols-outlined !text-4xl" data-icon="layers" data-weight="fill">layers</span>
+</div>
+<div>
+<h2 class="font-headline-lg text-headline-lg uppercase leading-none">The 2-Step</h2>
+<p class="font-label-bold text-label-bold text-on-surface-variant uppercase tracking-widest mt-2">Evaluation &amp; Verification</p>
+</div>
+</div>
+<p class="font-body-md text-body-md mb-8 text-on-surface-variant">
+          Built for sustainable performance. Lower targets across two distinct phases ensure you have the discipline to manage institutional size.
+        </p>
+<div class="grid grid-cols-2 gap-8 mb-10">
+<div class="bg-surface-container-low p-6">
+<p class="font-label-bold text-label-bold uppercase text-primary mb-2">Phase 1</p>
+<p class="font-headline-md text-headline-md mb-1 text-on-surface">8% Target</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Evaluation</p>
+</div>
+<div class="bg-surface-container-low p-6">
+<p class="font-label-bold text-label-bold uppercase text-primary mb-2">Phase 2</p>
+<p class="font-headline-md text-headline-md mb-1 text-on-surface">5% Target</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Verification</p>
+</div>
+</div>
+<div class="space-y-4 mb-10">
+<div class="flex justify-between items-center py-4 border-b border-outline-variant">
+<span class="font-label-bold text-label-bold uppercase">Max Daily Loss</span>
+<span class="font-headline-md text-headline-md">5%</span>
+</div>
+<div class="flex justify-between items-center py-4 border-b border-outline-variant">
+<span class="font-label-bold text-label-bold uppercase">Max Overall Loss</span>
+<span class="font-headline-md text-headline-md">10%</span>
+</div>
+<div class="flex justify-between items-center py-4 border-b border-outline-variant">
+<span class="font-label-bold text-label-bold uppercase">Payout Ratio</span>
+<span class="font-headline-md text-headline-md">80%</span>
+</div>
+</div>
+<img class="w-full h-48 object-cover grayscale brightness-110 mb-8 border border-outline" data-alt="A minimalist architectural shot of an ultra-modern office corridor featuring clean lines, vast glass surfaces, and high-contrast tonal layering. The scene is bathed in bright daylight, emphasizing a pristine white and charcoal color palette with subtle hints of yellow from safety signage or furniture. The mood is professional, calm, and focused, reflecting strategic mastery and institutional-grade stability." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHWufCOvvtwRs0fZ6E7p6uyzC63ESa-VUp75IONbEZD10YKdAC4OtH2zUZbJr_cJCZ1_k22ylco3XqKvgZhqyOYMU_dpVZgWi4ezXfZMZ-ayy6mIj4V47dc7sbvpcELj-3TZ5ZT49TPMsjNePH2hbl7ZGceEw5IeY_Q88PU0rgcJbkLoi6QP-8KvH2026ed9ceZBXkAV7atrR7zckCCPvxsnBYQyTzCTiY8e4qVmzSm-D5rhmLQwaVsuzJtKWk7y3TUw3VS1hEbo5G"/>
+<a href="pricing.html" class="w-full py-5 border-2 border-on-surface text-on-surface font-label-bold text-label-bold uppercase hover:bg-on-surface hover:text-white transition-all text-center block">Start 2-Step Challenge</a>
+</div>
+</div>
+<!-- Evaluation Roadmap Bento -->
+<section class="mt-24">
+<h3 class="font-headline-lg text-headline-lg uppercase mb-12 border-l-4 border-primary pl-6">The Road to <span class="text-primary">Funding</span></h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="glass-card p-8 border-t-4 border-t-on-surface">
+<div class="text-primary mb-4 font-black font-headline-md">01</div>
+<h4 class="font-headline-md text-headline-md uppercase mb-3">Assessment</h4>
+<p class="font-body-md text-on-surface-variant">Demonstrate your edge in the market by hitting our risk-adjusted profit targets while adhering to strict drawdown limits.</p>
+</div>
+<div class="glass-card p-8 border-t-4 border-t-primary-container">
+<div class="text-primary mb-4 font-black font-headline-md">02</div>
+<h4 class="font-headline-md text-headline-md uppercase mb-3">Compliance</h4>
+<p class="font-body-md text-on-surface-variant">Our automated risk engine verifies your trade history to ensure consistency and professional risk management protocols.</p>
+</div>
+<div class="glass-card p-8 border-t-4 border-t-on-surface">
+<div class="text-primary mb-4 font-black font-headline-md">03</div>
+<h4 class="font-headline-md text-headline-md uppercase mb-3">Live Access</h4>
+<p class="font-body-md text-on-surface-variant">Access a Quickstrike master account with up to $200k in capital. Trade, win, and keep up to 90% of the generated profits.</p>
+</div>
+</div>
+</section>
+<!-- Rules Section (Condensed Table Pattern) -->
+<section class="mt-24 glass-card overflow-hidden">
+<div class="p-8 bg-inverse-surface">
+<h3 class="font-headline-md text-headline-md uppercase text-on-primary">Core Trading Rules</h3>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead class="bg-surface-container-high">
+<tr>
+<th class="p-6 font-label-bold text-label-bold uppercase">Standard Rules</th>
+<th class="p-6 font-label-bold text-label-bold uppercase">Status</th>
+<th class="p-6 font-label-bold text-label-bold uppercase">Description</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant">
+<tr class="hover:bg-primary-container/5 transition-colors">
+<td class="p-6 font-label-bold uppercase">Weekend Holding</td>
+<td class="p-6"><span class="bg-primary-container px-3 py-1 text-[10px] font-bold uppercase">Allowed</span></td>
+<td class="p-6 text-on-surface-variant">Maintain positions over the weekend across all challenge types.</td>
+</tr>
+<tr class="hover:bg-primary-container/5 transition-colors">
+<td class="p-6 font-label-bold uppercase">News Trading</td>
+<td class="p-6"><span class="bg-primary-container px-3 py-1 text-[10px] font-bold uppercase">Allowed</span></td>
+<td class="p-6 text-on-surface-variant">Execute during high-impact news events without restrictions.</td>
+</tr>
+<tr class="hover:bg-primary-container/5 transition-colors">
+<td class="p-6 font-label-bold uppercase">Expert Advisors (EA)</td>
+<td class="p-6"><span class="bg-primary-container px-3 py-1 text-[10px] font-bold uppercase">Allowed</span></td>
+<td class="p-6 text-on-surface-variant">Use of algorithmic trading and custom EAs is fully permitted.</td>
+</tr>
+<tr class="hover:bg-primary-container/5 transition-colors">
+<td class="p-6 font-label-bold uppercase">Hedge Trading</td>
+<td class="p-6"><span class="bg-error-container text-on-error-container px-3 py-1 text-[10px] font-bold uppercase">Restricted</span></td>
+<td class="p-6 text-on-surface-variant">Hedging across multiple accounts is strictly prohibited.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</div>
+
+<!-- Pricing/Chart View -->
+<div id="pricing-view" class="view-content hidden">
+  <header class="mb-12 max-w-4xl">
+    <h1 class="font-headline-xl text-headline-xl text-on-surface mb-6 uppercase">Market <span class="text-primary">Intelligence</span></h1>
+    <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+      Real-time institutional-grade data for elite traders. Monitor the pulse of the global markets with our precision analytics suite.
+    </p>
+  </header>
+  
+  <div class="glass-card p-4 h-[700px] w-full overflow-hidden border border-outline/30 relative">
+    <div class="absolute inset-0 bg-black/20 animate-pulse flex items-center justify-center text-on-surface-variant font-label-bold uppercase tracking-widest" id="chart-loader">
+      Loading Live Data...
+    </div>
+    <!-- TradingView Widget BEGIN -->
+    <div class="tradingview-widget-container h-full w-full">
+      <div id="tradingview_chart" class="h-full w-full"></div>
+    </div>
+    <!-- TradingView Widget END -->
+  </div>
+</div>
+
+<!-- Rules View -->
+<div id="rules-view" class="view-content hidden">
+  <header class="mb-12 max-w-4xl">
+    <h1 class="font-headline-xl text-headline-xl text-on-surface mb-6 uppercase">Institutional <span class="text-primary">Grading</span></h1>
+    <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+      Our evaluation process is governed by 100 strict protocols. Adherence to these grading parameters is mandatory for all elite participants.
+    </p>
+  </header>
+
+  <div class="glass-card bg-slate-900 border-slate-700 p-10 overflow-hidden flex flex-col h-[800px]">
+    <div class="flex gap-4 mb-8 overflow-x-auto pb-4 scrollbar-hide">
+      <button onclick="scrollToCategory('grading')" class="whitespace-nowrap px-6 py-2 bg-primary-container text-on-primary-container font-label-bold uppercase text-xs hover:bg-primary transition-all">Phase 1 Grading</button>
+      <button onclick="scrollToCategory('risk')" class="whitespace-nowrap px-6 py-2 border border-outline/30 text-on-surface font-label-bold uppercase text-xs hover:bg-surface-variant transition-all">Risk Parameters</button>
+      <button onclick="scrollToCategory('violations')" class="whitespace-nowrap px-6 py-2 border border-outline/30 text-on-surface font-label-bold uppercase text-xs hover:bg-surface-variant transition-all">Violation Clauses</button>
+      <button onclick="scrollToCategory('discipline')" class="whitespace-nowrap px-6 py-2 border border-outline/30 text-on-surface font-label-bold uppercase text-xs hover:bg-surface-variant transition-all">Discipline</button>
+      <button onclick="scrollToCategory('execution')" class="whitespace-nowrap px-6 py-2 border border-outline/30 text-on-surface font-label-bold uppercase text-xs hover:bg-surface-variant transition-all">Execution</button>
+    </div>
+
+    <div id="rules-scroll-container" class="flex-1 overflow-y-auto pr-6 space-y-12 custom-scrollbar">
+      <!-- Category 1 -->
+      <section id="cat-grading">
+        <h3 class="font-headline-md text-primary uppercase mb-6 border-b border-primary/20 pb-2">01. Phase 1 Performance Grading</h3>
+        <div class="grid grid-cols-1 gap-4">
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10 hover:border-primary/50 transition-all">
+            <span class="text-primary font-black opacity-50">001</span>
+            <p class="text-slate-300">Participants must achieve a minimum profit target of 10% within the evaluation period.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">002</span>
+            <p class="text-slate-300">Minimum active trading days requirement is set to 5 days per phase.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">003</span>
+            <p class="text-slate-300">All positions must be closed before the final second of the evaluation deadline.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">004</span>
+            <p class="text-slate-300">Consistency score is calculated based on daily profit distribution variance.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">005</span>
+            <p class="text-slate-300">Maximum leverage utilized must align with the specific tier requirements.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">006</span>
+            <p class="text-slate-300">Profit achieved during high-impact news may be subject to review for consistency.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">007</span>
+            <p class="text-slate-300">Grading includes an assessment of 'Positive Expectancy' across at least 20 executions.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">008</span>
+            <p class="text-slate-300">Trailing drawdown is measured from high-water mark equity at all times.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">009</span>
+            <p class="text-slate-300">Evaluation is considered complete only after KYC and Risk Engine approval.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">010</span>
+            <p class="text-slate-300">Reset options are available only for accounts that did not violate core risk parameters.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">011</span>
+            <p class="text-slate-300">Maximum account growth per single execution is capped at 3% for grading purposes.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">012</span>
+            <p class="text-slate-300">Hedging between multiple evaluation accounts results in immediate disqualification.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">013</span>
+            <p class="text-slate-300">Demo execution must mirror real-world liquidity and slippage conditions.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">014</span>
+            <p class="text-slate-300">Participants must demonstrate an understanding of ADR (Average Daily Range).</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">015</span>
+            <p class="text-slate-300">Equity curve stability is weighted 30% towards the final grading score.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">016</span>
+            <p class="text-slate-300">Any manual intervention from the risk desk will result in a phase reset.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">017</span>
+            <p class="text-slate-300">Proprietary EA usage requires prior whitelist approval from the compliance unit.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">018</span>
+            <p class="text-slate-300">Grading for Phase 2 begins automatically 24 hours after Phase 1 completion.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">019</span>
+            <p class="text-slate-300">Verification of trade logs is conducted to ensure no "high-frequency gambling" occurred.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">020</span>
+            <p class="text-slate-300">The 1-Step challenge requires a higher consistency score due to aggressive scaling.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Category 2 -->
+      <section id="cat-risk">
+        <h3 class="font-headline-md text-primary uppercase mb-6 border-b border-primary/20 pb-2">02. Core Risk Parameters</h3>
+        <div class="grid grid-cols-1 gap-4">
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">021</span>
+            <p class="text-slate-300">Daily drawdown is calculated based on the previous day's closing equity.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">022</span>
+            <p class="text-slate-300">Maximum daily loss limit is strictly set at 5% of the starting daily equity.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">023</span>
+            <p class="text-slate-300">Overall maximum drawdown cannot exceed 10% of the initial account balance.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">024</span>
+            <p class="text-slate-300">Stop losses must be placed within 60 seconds of any position execution.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">025</span>
+            <p class="text-slate-300">The risk-per-trade cannot exceed 2% of the current account balance.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">026</span>
+            <p class="text-slate-300">Total open risk across all positions is capped at 5% at any given time.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">027</span>
+            <p class="text-slate-300">Scaling in is permitted only if the initial position is already at break-even.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">028</span>
+            <p class="text-slate-300">Maximum lot size is determined by the specific asset volatility index.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">029</span>
+            <p class="text-slate-300">Over-leveraging during low liquidity periods results in a warning from the risk desk.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">030</span>
+            <p class="text-slate-300">Automated kill-switch triggers at 4.5% daily drawdown to protect capital.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">031</span>
+            <p class="text-slate-300">Correlation risk must be managed; no more than 3 positions on the same currency.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">032</span>
+            <p class="text-slate-300">Mental stop losses are not recognized; only hard stops are valid for risk audits.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">033</span>
+            <p class="text-slate-300">Risk-off protocols must be initiated during extreme market volatility events.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">034</span>
+            <p class="text-slate-300">A maximum of 5% of the account can be risked on news-based executions.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">035</span>
+            <p class="text-slate-300">Trailing stops are recommended but must be managed manually or via approved EAs.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">036</span>
+            <p class="text-slate-300">Drawdown violations are monitored 24/7 by the institutional risk engine.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">037</span>
+            <p class="text-slate-300">Account balance must never drop below the 'Initial Deposit - 10%' threshold.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">038</span>
+            <p class="text-slate-300">Profit targets must be hit while maintaining a Sharpe Ratio above 1.5.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">039</span>
+            <p class="text-slate-300">Slippage exceeding 10 pips during entry requires immediate trade review.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">040</span>
+            <p class="text-slate-300">Institutional capital is protected by a secondary 'Hard Stop' at the broker level.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Category 3 -->
+      <section id="cat-violations">
+        <h3 class="font-headline-md text-primary uppercase mb-6 border-b border-primary/20 pb-2">03. Operational Violation Clauses</h3>
+        <div class="grid grid-cols-1 gap-4">
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">041</span>
+            <p class="text-slate-300">Arbitrage trading (Latent or HFT) is strictly prohibited and results in a permanent ban.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">042</span>
+            <p class="text-slate-300">Grid trading and Martingale strategies are classified as high-risk violations.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">043</span>
+            <p class="text-slate-300">Trading during restricted high-impact news windows (±2 mins) is a violation.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">044</span>
+            <p class="text-slate-300">Account management by third parties is not permitted under any circumstances.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">045</span>
+            <p class="text-slate-300">Reverse trading or group hedging between different users is an institutional violation.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">046</span>
+            <p class="text-slate-300">Exploiting platform bugs or data feed errors leads to immediate account forfeiture.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">047</span>
+            <p class="text-slate-300">Maintaining positions over the weekend without 'Swing' status is a violation.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">048</span>
+            <p class="text-slate-300">Copy-trading from external signals is restricted for all elite evaluations.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">049</span>
+            <p class="text-slate-300">Multiple login IPs from different geographical regions will flag a security audit.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">050</span>
+            <p class="text-slate-300">Consistent failure to set stop losses results in a mandatory risk consultation.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">051</span>
+            <p class="text-slate-300">A single violation of the maximum daily drawdown limit ends the evaluation.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">052</span>
+            <p class="text-slate-300">Violating the news trading rule results in the deduction of profits from that trade.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">053</span>
+            <p class="text-slate-300">Second violation of any minor rule results in a hard reset of the account.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">054</span>
+            <p class="text-slate-300">Using 'Account Passing' services is a violation of the Terms of Service.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">055</span>
+            <p class="text-slate-300">Inactivity for more than 30 consecutive days results in account expiration.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">056</span>
+            <p class="text-slate-300">Deliberate manipulation of demo spreads is an ethics violation.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">057</span>
+            <p class="text-slate-300">Abusing the refund policy during an active evaluation results in a ban.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">058</span>
+            <p class="text-slate-300">Spamming the risk desk with invalid support tickets is a conduct violation.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">059</span>
+            <p class="text-slate-300">Failure to provide valid identity documentation is a compliance violation.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">060</span>
+            <p class="text-slate-300">Violations are logged permanently and may impact future applications.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Category 4 -->
+      <section id="cat-discipline">
+        <h3 class="font-headline-md text-primary uppercase mb-6 border-b border-primary/20 pb-2">04. Institutional Discipline Protocols</h3>
+        <div class="grid grid-cols-1 gap-4">
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">061</span>
+            <p class="text-slate-300">Trading plans must be strictly followed; deviations result in poor grading scores.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">062</span>
+            <p class="text-slate-300">Patience is a metric; waiting for A+ setups is rewarded in the final review.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">063</span>
+            <p class="text-slate-300">Journaling every single execution is a requirement for professional funding.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">064</span>
+            <p class="text-slate-300">Emotional stability is assessed via the timing and frequency of executions.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">065</span>
+            <p class="text-slate-300">Daily self-review of trades is mandatory for elite participants.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">066</span>
+            <p class="text-slate-300">Adhering to a specific trading window (e.g. NY Session) shows discipline.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">067</span>
+            <p class="text-slate-300">Avoiding 'Over-trading' is critical; max 5 executions per day is recommended.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">068</span>
+            <p class="text-slate-300">Continuous education and backtesting during off-hours is expected.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">069</span>
+            <p class="text-slate-300">Maintaining a professional workstation environment is a mental habit.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">070</span>
+            <p class="text-slate-300">Respecting the market's randomness while trusting your edge.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">071</span>
+            <p class="text-slate-300">Developing a routine for entry, management, and exit.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">072</span>
+            <p class="text-slate-300">Limiting distractions (social media, news) while actively trading.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">073</span>
+            <p class="text-slate-300">Practicing 'Mindful Execution' by double-checking lot sizes before entry.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">074</span>
+            <p class="text-slate-300">Accepting small losses as part of the business model.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">075</span>
+            <p class="text-slate-300">Never chasing a move that has already extended; wait for the retest.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">076</span>
+            <p class="text-slate-300">Institutional discipline means knowing when NOT to trade.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">077</span>
+            <p class="text-slate-300">Consistency in execution leads to consistency in results.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">078</span>
+            <p class="text-slate-300">Self-discipline is the primary asset of a funded trader.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">079</span>
+            <p class="text-slate-300">Professionalism is maintained even during drawdown periods.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">080</span>
+            <p class="text-slate-300">Elite status is earned through thousands of disciplined actions.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Category 5 -->
+      <section id="cat-execution">
+        <h3 class="font-headline-md text-primary uppercase mb-6 border-b border-primary/20 pb-2">05. Elite Execution Standards</h3>
+        <div class="grid grid-cols-1 gap-4">
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">081</span>
+            <p class="text-slate-300">Executing only when all HTF and LTF confluences align.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">082</span>
+            <p class="text-slate-300">Precision entry at institutional points of interest (POI).</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">083</span>
+            <p class="text-slate-300">Dynamic profit-taking at pre-defined liquidity pools.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">084</span>
+            <p class="text-slate-300">Scaling out 50% of the position at the first significant resistance.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">085</span>
+            <p class="text-slate-300">Using Limit Orders for institutional precision and reduced slippage.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">086</span>
+            <p class="text-slate-300">Institutional 'Stop-Run' awareness before entering a position.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">087</span>
+            <p class="text-slate-300">Managing open positions with clinical detachment.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">088</span>
+            <p class="text-slate-300">Recognizing 'Fair Value Gaps' for high-probability re-entries.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">089</span>
+            <p class="text-slate-300">Trading only the most liquid pairs to ensure tight spreads.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">090</span>
+            <p class="text-slate-300">Mastering one single asset before diversifying the portfolio.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">091</span>
+            <p class="text-slate-300">Using 'Optimal Trade Entry' (OTE) Fibonacci levels for precision.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">092</span>
+            <p class="text-slate-300">Awareness of the 'Institutional Daily Bias' before session open.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">093</span>
+            <p class="text-slate-300">Executing with zero hesitation when the plan signals a trade.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">094</span>
+            <p class="text-slate-300">Managing risk-to-reward to ensure a positive mathematical expectation.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">095</span>
+            <p class="text-slate-300">Refining execution through thousands of hours of screen time.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">096</span>
+            <p class="text-slate-300">Understanding 'Order Blocks' and 'Breaker Blocks' for entry logic.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">097</span>
+            <p class="text-slate-300">Always protecting the initial capital; profit is the second priority.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">098</span>
+            <p class="text-slate-300">Executing with a high-performance mindset and zero ego.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">099</span>
+            <p class="text-slate-300">Continuous refinement of the trading edge based on data analysis.</p>
+          </div>
+          <div class="rule-item flex gap-4 p-4 bg-white/5 border border-white/10">
+            <span class="text-primary font-black opacity-50">100</span>
+            <p class="text-slate-300">Elite execution is the hallmark of a Quickstrike Master Trader.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>
+
+<!-- FAQ View (Live Market Dashboard) -->
+<!-- FAQ View (Tradable Assets) -->
+<div id="faq-view" class="view-content hidden">
+  <header class="mb-12 max-w-4xl">
+    <h1 class="font-headline-xl text-headline-xl text-on-surface mb-6 uppercase">Tradable <span class="text-primary">Assets</span></h1>
+    <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+      Explore our institutional-grade asset list. We provide high-leverage access to the most liquid markets in the world.
+    </p>
+  </header>
+
+  <div class="glass-card overflow-hidden border border-outline/20">
+    <div class="overflow-x-auto">
+      <table class="w-full text-left border-collapse">
+        <thead>
+          <tr class="bg-surface-container-high border-b border-outline/20">
+            <th class="p-6 font-label-bold text-label-bold uppercase text-primary">Asset Name</th>
+            <th class="p-6 font-label-bold text-label-bold uppercase text-on-surface-variant">Ticker</th>
+            <th class="p-6 font-label-bold text-label-bold uppercase text-on-surface-variant text-right">Live Price</th>
+            <th class="p-6 font-label-bold text-label-bold uppercase text-on-surface-variant text-right">Status</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-outline/10">
+          <tr class="hover:bg-white/5 transition-colors cursor-default">
+            <td class="p-6 flex items-center gap-4">
+              <div class="w-8 h-8 rounded-full bg-yellow-500/20 flex items-center justify-center text-yellow-500 font-bold">B</div>
+              <span class="font-headline-sm">Bitcoin</span>
+            </td>
+            <td class="p-6 text-on-surface-variant font-mono">BTC/USD</td>
+            <td class="p-6 text-right font-headline-sm text-on-surface tabular-nums">---.---</td>
+            <td class="p-6 text-right font-label-bold text-primary tabular-nums">LIVE</td>
+          </tr>
+          <tr class="hover:bg-white/5 transition-colors cursor-default">
+            <td class="p-6 flex items-center gap-4">
+              <div class="w-8 h-8 rounded-full bg-blue-500/20 flex items-center justify-center text-blue-400 font-bold">E</div>
+              <span class="font-headline-sm">Ethereum</span>
+            </td>
+            <td class="p-6 text-on-surface-variant font-mono">ETH/USD</td>
+            <td class="p-6 text-right font-headline-sm text-on-surface tabular-nums">---.---</td>
+            <td class="p-6 text-right font-label-bold text-primary tabular-nums">LIVE</td>
+          </tr>
+          <tr class="hover:bg-white/5 transition-colors cursor-default">
+            <td class="p-6 flex items-center gap-4">
+              <div class="w-8 h-8 rounded-full bg-purple-500/20 flex items-center justify-center text-purple-400 font-bold">S</div>
+              <span class="font-headline-sm">Solana</span>
+            </td>
+            <td class="p-6 text-on-surface-variant font-mono">SOL/USD</td>
+            <td class="p-6 text-right font-headline-sm text-on-surface tabular-nums">---.---</td>
+            <td class="p-6 text-right font-label-bold text-primary tabular-nums">LIVE</td>
+          </tr>
+          <tr class="hover:bg-white/5 transition-colors cursor-default">
+            <td class="p-6 flex items-center gap-4">
+              <div class="w-8 h-8 rounded-full bg-green-500/20 flex items-center justify-center text-green-400 font-bold">A</div>
+              <span class="font-headline-sm">Cardano</span>
+            </td>
+            <td class="p-6 text-on-surface-variant font-mono">ADA/USD</td>
+            <td class="p-6 text-right font-headline-sm text-on-surface tabular-nums">---.---</td>
+            <td class="p-6 text-right font-label-bold text-primary tabular-nums">LIVE</td>
+          </tr>
+          <tr class="hover:bg-white/5 transition-colors cursor-default">
+            <td class="p-6 flex items-center gap-4">
+              <div class="w-8 h-8 rounded-full bg-orange-500/20 flex items-center justify-center text-orange-400 font-bold">D</div>
+              <span class="font-headline-sm">Polkadot</span>
+            </td>
+            <td class="p-6 text-on-surface-variant font-mono">DOT/USD</td>
+            <td class="p-6 text-right font-headline-sm text-on-surface tabular-nums">---.---</td>
+            <td class="p-6 text-right font-label-bold text-primary tabular-nums">LIVE</td>
+          </tr>
+          <tr class="hover:bg-white/5 transition-colors cursor-default">
+            <td class="p-6 flex items-center gap-4">
+              <div class="w-8 h-8 rounded-full bg-slate-500/20 flex items-center justify-center text-slate-400 font-bold">$</div>
+              <span class="font-headline-sm">Gold (Spot)</span>
+            </td>
+            <td class="p-6 text-on-surface-variant font-mono">XAU/USD</td>
+            <td class="p-6 text-right font-headline-sm text-on-surface tabular-nums">---.---</td>
+            <td class="p-6 text-right font-label-bold text-primary tabular-nums">LIVE</td>
+          </tr>
+          <tr class="hover:bg-white/5 transition-colors cursor-default">
+            <td class="p-6 flex items-center gap-4">
+              <div class="w-8 h-8 rounded-full bg-blue-500/20 flex items-center justify-center text-blue-400 font-bold">€</div>
+              <span class="font-headline-sm">Euro / US Dollar</span>
+            </td>
+            <td class="p-6 text-on-surface-variant font-mono">EUR/USD</td>
+            <td class="p-6 text-right font-headline-sm text-on-surface tabular-nums">---.---</td>
+            <td class="p-6 text-right font-label-bold text-primary tabular-nums">LIVE</td>
+          </tr>
+          <tr class="hover:bg-white/5 transition-colors cursor-default">
+            <td class="p-6 flex items-center gap-4">
+              <div class="w-8 h-8 rounded-full bg-red-500/20 flex items-center justify-center text-red-400 font-bold">£</div>
+              <span class="font-headline-sm">British Pound</span>
+            </td>
+            <td class="p-6 text-on-surface-variant font-mono">GBP/USD</td>
+            <td class="p-6 text-right font-headline-sm text-on-surface tabular-nums">---.---</td>
+            <td class="p-6 text-right font-label-bold text-primary tabular-nums">LIVE</td>
+          </tr>
+          <tr class="hover:bg-white/5 transition-colors cursor-default">
+            <td class="p-6 flex items-center gap-4">
+              <div class="w-8 h-8 rounded-full bg-cyan-500/20 flex items-center justify-center text-cyan-400 font-bold">¥</div>
+              <span class="font-headline-sm">USD / Japanese Yen</span>
+            </td>
+            <td class="p-6 text-on-surface-variant font-mono">USD/JPY</td>
+            <td class="p-6 text-right font-headline-sm text-on-surface tabular-nums">---.---</td>
+            <td class="p-6 text-right font-label-bold text-primary tabular-nums">LIVE</td>
+          </tr>
+          <tr class="hover:bg-white/5 transition-colors cursor-default">
+            <td class="p-6 flex items-center gap-4">
+              <div class="w-8 h-8 rounded-full bg-yellow-600/20 flex items-center justify-center text-yellow-600 font-bold">W</div>
+              <span class="font-headline-sm">WTI Crude Oil</span>
+            </td>
+            <td class="p-6 text-on-surface-variant font-mono">USOIL</td>
+            <td class="p-6 text-right font-headline-sm text-on-surface tabular-nums">---.---</td>
+            <td class="p-6 text-right font-label-bold text-primary tabular-nums">LIVE</td>
+          </tr>
+          <tr class="hover:bg-white/5 transition-colors cursor-default">
+            <td class="p-6 flex items-center gap-4">
+              <div class="w-8 h-8 rounded-full bg-indigo-500/20 flex items-center justify-center text-indigo-400 font-bold">N</div>
+              <span class="font-headline-sm">Nasdaq 100</span>
+            </td>
+            <td class="p-6 text-on-surface-variant font-mono">NAS100</td>
+            <td class="p-6 text-right font-headline-sm text-on-surface tabular-nums">---.---</td>
+            <td class="p-6 text-right font-label-bold text-primary tabular-nums">LIVE</td>
+          </tr>
+          <tr class="hover:bg-white/5 transition-colors cursor-default">
+            <td class="p-6 flex items-center gap-4">
+              <div class="w-8 h-8 rounded-full bg-gray-500/20 flex items-center justify-center text-gray-400 font-bold">X</div>
+              <span class="font-headline-sm">XRP</span>
+            </td>
+            <td class="p-6 text-on-surface-variant font-mono">XRP/USD</td>
+            <td class="p-6 text-right font-headline-sm text-on-surface tabular-nums">---.---</td>
+            <td class="p-6 text-right font-label-bold text-primary tabular-nums">LIVE</td>
+          </tr>
+          <tr class="hover:bg-white/5 transition-colors cursor-default">
+            <td class="p-6 flex items-center gap-4">
+              <div class="w-8 h-8 rounded-full bg-pink-500/20 flex items-center justify-center text-pink-400 font-bold">A</div>
+              <span class="font-headline-sm">Avalanche</span>
+            </td>
+            <td class="p-6 text-on-surface-variant font-mono">AVAX/USD</td>
+            <td class="p-6 text-right font-headline-sm text-on-surface tabular-nums">---.---</td>
+            <td class="p-6 text-right font-label-bold text-primary tabular-nums">LIVE</td>
+          </tr>
+          <tr class="hover:bg-white/5 transition-colors cursor-default">
+            <td class="p-6 flex items-center gap-4">
+              <div class="w-8 h-8 rounded-full bg-cyan-700/20 flex items-center justify-center text-cyan-600 font-bold">L</div>
+              <span class="font-headline-sm">Litecoin</span>
+            </td>
+            <td class="p-6 text-on-surface-variant font-mono">LTC/USD</td>
+            <td class="p-6 text-right font-headline-sm text-on-surface tabular-nums">---.---</td>
+            <td class="p-6 text-right font-label-bold text-primary tabular-nums">LIVE</td>
+          </tr>
+          <tr class="hover:bg-white/5 transition-colors cursor-default">
+            <td class="p-6 flex items-center gap-4">
+              <div class="w-8 h-8 rounded-full bg-emerald-500/20 flex items-center justify-center text-emerald-400 font-bold">C</div>
+              <span class="font-headline-sm">Chainlink</span>
+            </td>
+            <td class="p-6 text-on-surface-variant font-mono">LINK/USD</td>
+            <td class="p-6 text-right font-headline-sm text-on-surface tabular-nums">---.---</td>
+            <td class="p-6 text-right font-label-bold text-primary tabular-nums">LIVE</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+</main>
+
+<!-- Login Modal -->
+<div id="login-modal" class="fixed inset-0 z-[100] hidden items-center justify-center px-4">
+  <div class="absolute inset-0 bg-black/60 backdrop-blur-md" onclick="closeLoginModal()"></div>
+  <div class="glass-card bg-white dark:bg-black w-full max-w-md p-10 relative z-10 border-t-4 border-primary">
+    <button onclick="closeLoginModal()" class="absolute top-6 right-6 text-on-surface-variant hover:text-primary transition-colors">
+      <span class="material-symbols-outlined">close</span>
+    </button>
+    
+    <div class="text-center mb-10">
+      <div class="text-2xl font-black italic uppercase tracking-tighter mb-2">Sign In</div>
+      <p class="text-on-surface-variant text-sm">Access your Quickstrike dashboard</p>
+    </div>
+
+    <form class="space-y-6" onsubmit="event.preventDefault();">
+      <div>
+        <label class="block text-[10px] font-label-bold uppercase text-on-surface-variant mb-2">Email Address</label>
+        <input type="email" class="w-full px-4 py-3 bg-surface-container-low border border-outline/20 focus:border-primary focus:ring-0 transition-all outline-none" placeholder="name@example.com">
+      </div>
+      <div>
+        <div class="flex justify-between items-center mb-2">
+          <label class="block text-[10px] font-label-bold uppercase text-on-surface-variant">Password</label>
+          <a href="#" class="text-[10px] font-label-bold uppercase text-primary hover:underline">Forgot Password?</a>
+        </div>
+        <input type="password" class="w-full px-4 py-3 bg-surface-container-low border border-outline/20 focus:border-primary focus:ring-0 transition-all outline-none" placeholder="••••••••">
+      </div>
+      <div class="flex items-center gap-2">
+        <input type="checkbox" id="remember" class="w-4 h-4 text-primary bg-surface-container-low border-outline/20 rounded focus:ring-0">
+        <label for="remember" class="text-[10px] font-label-bold uppercase text-on-surface-variant">Remember me</label>
+      </div>
+      <button class="w-full py-4 bg-primary text-white font-label-bold uppercase hover:bg-on-surface transition-all active:scale-95 shadow-lg shadow-primary/20">Sign In to Dashboard</button>
+    </form>
+    
+    <div class="mt-8 pt-8 border-t border-outline/10 text-center">
+      <p class="text-xs text-on-surface-variant">Don't have an account? <a href="careers.html" target="_blank" class="text-primary font-bold hover:underline">Join Challenge</a></p>
+    </div>
+  </div>
+</div>
+<!-- Footer -->
+<footer class="bg-slate-900 dark:bg-black flex flex-col gap-8 px-10 py-16 w-full full-width border-t-2 border-slate-800">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+<div class="text-xl font-black text-yellow-400 font-space-grotesk italic uppercase">QUICKSTRIKE CAPITAL</div>
+<div class="flex gap-6">
+<a class="font-space-grotesk text-[10px] leading-tight uppercase tracking-widest text-slate-500 hover:text-yellow-400 transition-colors opacity-80 hover:opacity-100" href="#">Terms</a>
+<a class="font-space-grotesk text-[10px] leading-tight uppercase tracking-widest text-slate-500 hover:text-yellow-400 transition-colors opacity-80 hover:opacity-100" href="#">Privacy</a>
+<a class="font-space-grotesk text-[10px] leading-tight uppercase tracking-widest text-slate-500 hover:text-yellow-400 transition-colors opacity-80 hover:opacity-100" href="#">Risk Disclosure</a>
+<a class="font-space-grotesk text-[10px] leading-tight uppercase tracking-widest text-slate-500 hover:text-yellow-400 transition-colors opacity-80 hover:opacity-100" href="#">Status</a>
+</div>
+</div>
+<p class="font-space-grotesk text-[10px] leading-tight uppercase tracking-widest text-slate-500 max-w-4xl">
+      © 2024 QUICKSTRIKE CAPITAL. HIGH-RISK INVESTMENT WARNING: Trading derivatives carries a high level of risk to your capital and you should only trade with money you can afford to lose.
+    </p>
+</footer>
+<script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script>
+<script>
+  function scrollToCategory(cat) {
+    const container = document.getElementById('rules-scroll-container');
+    const element = document.getElementById('cat-' + cat);
+    if (container && element) {
+      container.scrollTo({
+        top: element.offsetTop - container.offsetTop,
+        behavior: 'smooth'
+      });
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const navChallenges = document.getElementById('nav-challenges');
+    const navPricing = document.getElementById('nav-pricing');
+    const navRules = document.getElementById('nav-rules');
+    const navFaq = document.getElementById('nav-faq');
+    const btnLogin = document.getElementById('btn-login');
+    const loginModal = document.getElementById('login-modal');
+    
+    const challengesView = document.getElementById('challenges-view');
+    const pricingView = document.getElementById('pricing-view');
+    const rulesView = document.getElementById('rules-view');
+    const faqView = document.getElementById('faq-view');
+    
+    const chartLoader = document.getElementById('chart-loader');
+
+    let chartInitialized = false;
+
+    window.closeLoginModal = () => {
+      loginModal.classList.add('hidden');
+      loginModal.classList.remove('flex');
+      document.body.style.overflow = 'auto';
+    };
+
+    window.openLoginModal = () => {
+      loginModal.classList.remove('hidden');
+      loginModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    };
+
+    if(btnLogin) btnLogin.addEventListener('click', openLoginModal);
+
+    function initChart() {
+      if (chartInitialized) return;
+      
+      new TradingView.widget({
+        "autosize": true,
+        "symbol": "BINANCE:BTCUSDT",
+        "interval": "D",
+        "timezone": "Etc/UTC",
+        "theme": "dark",
+        "style": "1",
+        "locale": "en",
+        "toolbar_bg": "#f1f3f6",
+        "enable_publishing": false,
+        "hide_top_toolbar": false,
+        "allow_symbol_change": true,
+        "container_id": "tradingview_chart",
+        "onChartReady": () => {
+          if(chartLoader) chartLoader.style.display = 'none';
+        }
+      });
+      chartInitialized = true;
+    }
+
+    function switchView(target) {
+      // Remove active classes from all links
+      [navChallenges, navPricing, navRules, navFaq].forEach(link => {
+        if(!link) return;
+        link.classList.remove('text-slate-900', 'dark:text-yellow-400', 'border-b-2', 'border-yellow-400', 'pb-1');
+        link.classList.add('text-slate-500', 'dark:text-slate-400');
+      });
+
+      // Hide all views
+      [challengesView, pricingView, rulesView, faqView].forEach(view => {
+        if(view) view.classList.add('hidden');
+      });
+
+      if (target === 'pricing') {
+        pricingView.classList.remove('hidden');
+        navPricing.classList.remove('text-slate-500', 'dark:text-slate-400');
+        navPricing.classList.add('text-slate-900', 'dark:text-yellow-400', 'border-b-2', 'border-yellow-400', 'pb-1');
+        initChart();
+      } else if (target === 'rules') {
+        rulesView.classList.remove('hidden');
+        navRules.classList.remove('text-slate-500', 'dark:text-slate-400');
+        navRules.classList.add('text-slate-900', 'dark:text-yellow-400', 'border-b-2', 'border-yellow-400', 'pb-1');
+      } else if (target === 'faq') {
+        faqView.classList.remove('hidden');
+        navFaq.classList.remove('text-slate-500', 'dark:text-slate-400');
+        navFaq.classList.add('text-slate-900', 'dark:text-yellow-400', 'border-b-2', 'border-yellow-400', 'pb-1');
+      } else {
+        challengesView.classList.remove('hidden');
+        navChallenges.classList.remove('text-slate-500', 'dark:text-slate-400');
+        navChallenges.classList.add('text-slate-900', 'dark:text-yellow-400', 'border-b-2', 'border-yellow-400', 'pb-1');
+      }
+      
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    if(navChallenges) navChallenges.addEventListener('click', () => switchView('challenges'));
+    if(navPricing) navPricing.addEventListener('click', () => switchView('pricing'));
+    if(navRules) navRules.addEventListener('click', () => switchView('rules'));
+    if(navFaq) navFaq.addEventListener('click', () => switchView('faq'));
+  });
+</script>
+<style>
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #705d00;
+    border-radius: 10px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #e9c400;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+</style>
+</body></html>

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QUICKSTRIKE — Global Trading Evaluation Platform</title>
+  <meta name="description" content="QUICKSTRIKE Capital — the world's premier proprietary trading evaluation platform. Access up to $200k in funded capital through our 1-Step and 2-Step challenges.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ======== TICKER TAPE ======== -->
+  <div class="ticker" role="marquee" aria-label="Live market ticker">
+    <div class="ticker__track" id="ticker-track">
+      <!-- JS populates this -->
+    </div>
+  </div>
+
+  <!-- ======== NAVIGATION ======== -->
+  <nav class="nav" id="main-nav" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo" id="nav-logo">QUICKSTRIKE</a>
+      <div class="nav__links" id="nav-links">
+        <a href="#challenges" class="nav__link nav__link--active">Challenges</a>
+        <a href="pricing.html#pricing" class="nav__link">Pricing</a>
+        <a href="#rules" class="nav__link">Rules</a>
+        <a href="news.html" class="nav__link">Economic Calendar</a>
+      </div>
+      <div class="nav__actions" id="nav-actions">
+        <a href="login.html" class="btn btn--outline" id="login-btn">Login</a>
+        <a href="pricing.html#pricing" class="btn btn--primary" id="join-btn">Join Challenge</a>
+      </div>
+      <button class="nav__toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ======== MOBILE MENU ======== -->
+  <div class="nav__mobile" id="mobile-menu" role="dialog" aria-label="Mobile navigation">
+    <a href="#challenges" class="nav__link">Challenges</a>
+    <a href="pricing.html#pricing" class="nav__link">Pricing</a>
+    <a href="#rules" class="nav__link">Rules</a>
+    <a href="news.html" class="nav__link">Economic Calendar</a>
+    <div class="nav__actions-m">
+      <a href="login.html" class="btn btn--outline">Login</a>
+      <a href="pricing.html#pricing" class="btn btn--primary">Join Challenge</a>
+    </div>
+  </div>
+
+  <!-- ======== MAIN CONTENT ======== -->
+  <main class="main">
+
+    <!-- ---- Hero Section ---- -->
+    <header class="hero reveal" id="challenges">
+      <h1 class="hero__title">Evaluation <span class="text-primary">Process</span></h1>
+      <p class="hero__sub">Select your weapon. Whether you prefer a sprint or a marathon, our evaluation structures are designed to identify the most disciplined and elite market participants.</p>
+    </header>
+
+    <!-- ---- Challenge Cards ---- -->
+    <section class="challenges" aria-label="Trading evaluation challenges">
+      <div class="challenges__grid">
+
+        <!-- 1-STEP CARD -->
+        <article class="card card--1step reveal" id="card-1step" tabindex="0" aria-label="The 1-Step evaluation challenge">
+          <div class="card__badge">Aggressive Speed</div>
+          <div class="card__header">
+            <div class="card__icon card__icon--filled">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M11 21h-1l1-7H7.5c-.88 0-.33-.75-.31-.78C8.48 10.94 10.42 7.54 13 3h1l-1 7h3.5c.49 0 .56.33.47.51l-.07.15C12.96 17.55 11 21 11 21z"/>
+              </svg>
+            </div>
+            <div>
+              <h2 class="card__title">The 1-Step</h2>
+              <p class="card__subtitle">Single Phase Execution</p>
+            </div>
+          </div>
+          <p class="card__desc">Optimized for experienced traders who want to access capital immediately. One single target, no minimum days, maximum intensity.</p>
+          <div class="card__stats">
+            <div class="stat">
+              <span class="stat__label">Profit Target</span>
+              <span class="stat__value stat__value--primary">10%</span>
+            </div>
+            <div class="stat">
+              <span class="stat__label">Max Daily Loss</span>
+              <span class="stat__value">3%</span>
+            </div>
+            <div class="stat">
+              <span class="stat__label">Max Overall Loss</span>
+              <span class="stat__value">6%</span>
+            </div>
+            <div class="stat">
+              <span class="stat__label">Min Trading Days</span>
+              <span class="stat__value">0</span>
+            </div>
+          </div>
+          <div class="card__chart" id="chart-1step" aria-hidden="true">
+            <canvas id="canvas-1step"></canvas>
+          </div>
+          <a href="pricing.html" class="btn btn--dark" id="cta-1step">Start 1-Step Challenge</a>
+        </article>
+
+        <!-- 2-STEP CARD -->
+        <article class="card card--2step reveal reveal-delay-1" id="card-2step" tabindex="0" aria-label="The 2-Step evaluation challenge">
+          <div class="card__badge">Strategic Mastery</div>
+          <div class="card__header">
+            <div class="card__icon card__icon--bordered">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                <path d="M2 17l10 5 10-5"/>
+                <path d="M2 12l10 5 10-5"/>
+              </svg>
+            </div>
+            <div>
+              <h2 class="card__title">The 2-Step</h2>
+              <p class="card__subtitle">Evaluation &amp; Verification</p>
+            </div>
+          </div>
+          <p class="card__desc">Built for sustainable performance. Lower targets across two distinct phases ensure you have the discipline to manage institutional size.</p>
+          <div class="card__phases">
+            <div class="phase">
+              <p class="phase__label">Phase 1</p>
+              <p class="phase__value">8% Target</p>
+              <p class="phase__sub">Evaluation</p>
+            </div>
+            <div class="phase">
+              <p class="phase__label">Phase 2</p>
+              <p class="phase__value">5% Target</p>
+              <p class="phase__sub">Verification</p>
+            </div>
+          </div>
+          <div class="card__stats">
+            <div class="stat">
+              <span class="stat__label">Max Daily Loss</span>
+              <span class="stat__value">5%</span>
+            </div>
+            <div class="stat">
+              <span class="stat__label">Max Overall Loss</span>
+              <span class="stat__value">10%</span>
+            </div>
+            <div class="stat">
+              <span class="stat__label">Payout Ratio</span>
+              <span class="stat__value">80%</span>
+            </div>
+          </div>
+          <div class="card__chart" id="chart-2step" aria-hidden="true">
+            <canvas id="canvas-2step"></canvas>
+          </div>
+          <a href="pricing.html" class="btn btn--ghost" id="cta-2step">Start 2-Step Challenge</a>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- ---- Road to Funding ---- -->
+    <section class="roadmap" id="roadmap" aria-label="Funding process steps">
+      <h3 class="roadmap__title reveal">The Road to <span class="text-primary">Funding</span></h3>
+      <div class="roadmap__grid">
+        <div class="roadmap__card reveal">
+          <div class="roadmap__num">01</div>
+          <h4 class="roadmap__card-title">Assessment</h4>
+          <p class="roadmap__card-desc">Demonstrate your edge in the market by hitting our risk-adjusted profit targets while adhering to strict drawdown limits.</p>
+        </div>
+        <div class="roadmap__card reveal reveal-delay-1">
+          <div class="roadmap__num">02</div>
+          <h4 class="roadmap__card-title">Compliance</h4>
+          <p class="roadmap__card-desc">Our automated risk engine verifies your trade history to ensure consistency and professional risk management protocols.</p>
+        </div>
+        <div class="roadmap__card reveal reveal-delay-2">
+          <div class="roadmap__num">03</div>
+          <h4 class="roadmap__card-title">Live Access</h4>
+          <p class="roadmap__card-desc">Access a Quickstrike master account with up to $200k in capital. Trade, win, and keep up to 90% of the generated profits.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---- Core Trading Rules ---- -->
+    <section class="rules reveal" id="rules" aria-label="Trading rules">
+      <div class="rules__header">
+        <h3 class="rules__title">Core Trading Rules</h3>
+      </div>
+      <div class="rules__wrap">
+        <table class="rules__table">
+          <thead>
+            <tr>
+              <th scope="col">Standard Rules</th>
+              <th scope="col">Status</th>
+              <th scope="col">Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="rule-name">Weekend Holding</td>
+              <td><span class="chip chip--allowed">Allowed</span></td>
+              <td class="rule-desc">Maintain positions over the weekend across all challenge types.</td>
+            </tr>
+            <tr>
+              <td class="rule-name">News Trading</td>
+              <td><span class="chip chip--allowed">Allowed</span></td>
+              <td class="rule-desc">Execute during high-impact news events without restrictions.</td>
+            </tr>
+            <tr>
+              <td class="rule-name">Expert Advisors (EA)</td>
+              <td><span class="chip chip--allowed">Allowed</span></td>
+              <td class="rule-desc">Use of algorithmic trading and custom EAs is fully permitted.</td>
+            </tr>
+            <tr>
+              <td class="rule-name">Hedge Trading</td>
+              <td><span class="chip chip--restricted">Restricted</span></td>
+              <td class="rule-desc">Hedging across multiple accounts is strictly prohibited.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======== FOOTER ======== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">QUICKSTRIKE CAPITAL</div>
+        <div class="footer__links">
+          <a href="#" class="footer__link">Terms</a>
+          <a href="#" class="footer__link">Privacy</a>
+          <a href="#" class="footer__link">Risk Disclosure</a>
+          <a href="#" class="footer__link">Status</a>
+        </div>
+      </div>
+      <p class="footer__copy">&copy; 2024 QUICKSTRIKE CAPITAL. HIGH-RISK INVESTMENT WARNING: Trading derivatives carries a high level of risk to your capital and you should only trade with money you can afford to lose.</p>
+    </div>
+  </footer>
+
+  <!-- ======== THEME TOGGLE ======== -->
+  <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+    <span id="theme-icon">🌙</span>
+  </button>
+
+  <script src="app.js"></script>
+</body>
+</html>

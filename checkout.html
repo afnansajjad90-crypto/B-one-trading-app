@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout — QUICKSTRIKE Capital</title>
+  <meta name="description" content="Complete your registration for the Quickstrike Trading Challenge. Secure payment with EasyPaisa, JazzCash, and more.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ======== TICKER TAPE ======== -->
+  <div class="ticker" role="marquee" aria-label="Live market ticker">
+    <div class="ticker__track" id="ticker-track">
+      <!-- JS populates this -->
+    </div>
+  </div>
+
+  <!-- ======== NAVIGATION ======== -->
+  <nav class="nav" id="main-nav" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" id="nav-logo">QUICKSTRIKE</a>
+      <div class="nav__links" id="nav-links">
+        <a href="index.html#challenges" class="nav__link">Challenges</a>
+        <a href="pricing.html#pricing" class="nav__link">Pricing</a>
+        <a href="index.html#rules" class="nav__link">Rules</a>
+        <a href="news.html" class="nav__link">Economic Calendar</a>
+      </div>
+      <div class="nav__actions" id="nav-actions">
+        <a href="login.html" class="btn btn--outline" id="login-btn">Login</a>
+        <a href="pricing.html#pricing" class="btn btn--primary" id="join-btn">Join Challenge</a>
+      </div>
+      <button class="nav__toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ======== MAIN CONTENT ======== -->
+  <main class="main">
+    <div class="checkout">
+      <header class="hero reveal" style="padding-bottom: 40px; position: relative; overflow: hidden; border-radius: 12px; margin-bottom: 40px;">
+        <img src="checkout_header_banner_1778934224222.png" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.4; z-index: -1;">
+        <div style="position: relative; z-index: 1; padding: 40px;">
+          <h1 class="hero__title" style="margin-bottom: 8px;">Finalize <span class="text-primary">Registration</span></h1>
+          <p class="hero__sub">You are one step away from joining the elite. Complete your payment to start your evaluation challenge.</p>
+        </div>
+      </header>
+
+      <div class="checkout__grid">
+        <!-- Billing & Payment -->
+        <div class="checkout__left reveal">
+          
+          <!-- Billing Details -->
+          <div class="checkout__section">
+            <h2 class="checkout__title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              Billing Information
+            </h2>
+            <form id="checkout-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label">First Name</label>
+                  <input type="text" class="form-input" placeholder="John" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Last Name</label>
+                  <input type="text" class="form-input" placeholder="Doe" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Email Address</label>
+                <input type="email" class="form-input" placeholder="john@example.com" required>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label">Country</label>
+                  <input type="text" class="form-input" value="Pakistan" readonly>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Phone Number</label>
+                  <input type="tel" class="form-input" placeholder="+92 300 1234567" required>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <!-- Payment Methods -->
+          <div class="checkout__section">
+            <h2 class="checkout__title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+              Select Payment Method
+            </h2>
+            <div class="payment-grid">
+              
+              <!-- EasyPaisa -->
+              <label class="payment-option">
+                <input type="radio" name="payment" value="easypaisa" checked>
+                <div class="payment-option__card">
+                  <div class="payment-option__name">EasyPaisa</div>
+                  <div style="font-size: 0.6rem; color: var(--on-surface-variant);">Mobile Wallet</div>
+                </div>
+              </label>
+
+              <!-- JazzCash -->
+              <label class="payment-option">
+                <input type="radio" name="payment" value="jazzcash">
+                <div class="payment-option__card">
+                  <div class="payment-option__name">JazzCash</div>
+                  <div style="font-size: 0.6rem; color: var(--on-surface-variant);">Mobile Wallet</div>
+                </div>
+              </label>
+
+              <!-- Bank Transfer -->
+              <label class="payment-option">
+                <input type="radio" name="payment" value="bank">
+                <div class="payment-option__card">
+                  <div class="payment-option__name">Bank Transfer</div>
+                  <div style="font-size: 0.6rem; color: var(--on-surface-variant);">Direct Deposit</div>
+                </div>
+              </label>
+
+              <!-- Card -->
+              <label class="payment-option">
+                <input type="radio" name="payment" value="card">
+                <div class="payment-option__card">
+                  <div class="payment-option__name">Credit Card</div>
+                  <div style="font-size: 0.6rem; color: var(--on-surface-variant);">Visa / Mastercard</div>
+                </div>
+              </label>
+
+              <!-- Crypto -->
+              <label class="payment-option">
+                <input type="radio" name="payment" value="crypto">
+                <div class="payment-option__card">
+                  <div class="payment-option__name">Crypto</div>
+                  <div style="font-size: 0.6rem; color: var(--on-surface-variant);">USDT / BTC</div>
+                </div>
+              </label>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Order Summary -->
+        <aside class="checkout__right reveal reveal-delay-1">
+          <div class="checkout__section summary-card">
+            <h2 class="checkout__title">Order Summary</h2>
+            
+            <div class="summary-item">
+              <span class="summary-label">Challenge Type</span>
+              <span class="summary-value" id="summary-type">1-Step Evaluation</span>
+            </div>
+            <div class="summary-item">
+              <span class="summary-label">Account Size</span>
+              <span class="summary-value" id="summary-balance">$50,000</span>
+            </div>
+            <div class="summary-item">
+              <span class="summary-label">Registration Fee</span>
+              <span class="summary-value" id="summary-fee">$299</span>
+            </div>
+            <div class="summary-item">
+              <span class="summary-label">Refundable Status</span>
+              <span class="summary-value" style="color: #22c55e;">100% Refundable</span>
+            </div>
+
+            <div class="summary-item summary-item--total">
+              <span class="summary-label">Total Due</span>
+              <span class="summary-total-val" id="summary-total">$299</span>
+            </div>
+
+            <button type="submit" form="checkout-form" class="btn btn--primary complete-btn">
+              Complete Registration
+            </button>
+            
+            <p style="font-size: 0.7rem; color: var(--on-surface-variant); text-align: center; margin-top: 16px;">
+              By completing this purchase, you agree to our Terms of Service and Risk Disclosure.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <!-- ======== FOOTER ======== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">QUICKSTRIKE CAPITAL</div>
+        <div class="footer__links">
+          <a href="#" class="footer__link">Terms</a>
+          <a href="#" class="footer__link">Privacy</a>
+          <a href="#" class="footer__link">Risk Disclosure</a>
+          <a href="#" class="footer__link">Status</a>
+        </div>
+      </div>
+      <p class="footer__copy">&copy; 2024 QUICKSTRIKE CAPITAL. HIGH-RISK INVESTMENT WARNING: Trading derivatives carries a high level of risk to your capital.</p>
+    </div>
+  </footer>
+
+  <!-- ======== THEME TOGGLE ======== -->
+  <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+    <span id="theme-icon">🌙</span>
+  </button>
+
+  <script src="app.js"></script>
+  <script>
+    // Checkout specific logic
+    (function() {
+      const params = new URLSearchParams(window.location.search);
+      const tier = params.get('tier') || '50k';
+      const balance = params.get('balance') || '$50,000';
+      const price = params.get('price') || '$299';
+      const type = params.get('type') || '1step';
+
+      // Update UI
+      document.getElementById('summary-type').textContent = type === '1step' ? '1-Step Evaluation' : '2-Step Evaluation';
+      document.getElementById('summary-balance').textContent = balance;
+      document.getElementById('summary-fee').textContent = price;
+      document.getElementById('summary-total').textContent = price;
+
+      // Handle form submission
+      const form = document.getElementById('checkout-form');
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const payment = document.querySelector('input[name="payment"]:checked').value;
+        alert(`Redirecting to ${payment} gateway for ${price}...`);
+        // Here you would integrate the actual payment gateway
+      });
+    })();
+  </script>
+</body>
+</html>

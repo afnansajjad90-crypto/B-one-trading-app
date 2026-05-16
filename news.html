@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News Factory — QUICKSTRIKE Capital</title>
+  <meta name="description" content="Live Economic Calendar and Trading News Factory. Real-time data for global currency pairs and markets.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .news-container {
+      padding: 80px 0;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 80px var(--page-mx);
+    }
+    .calendar-wrap {
+      background: var(--glass-bg);
+      backdrop-filter: blur(20px);
+      border: 1px solid var(--glass-border);
+      padding: 24px;
+      border-radius: 12px;
+      min-height: 800px;
+    }
+    .news-header {
+      margin-bottom: 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+    .impact-legend {
+      display: flex;
+      gap: 16px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    .impact-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .impact-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
+    }
+    .impact--high { background: #ef4444; }
+    .impact--med { background: #f59e0b; }
+    .impact--low { background: #3b82f6; }
+  </style>
+</head>
+<body>
+
+  <!-- ======== TICKER TAPE ======== -->
+  <div class="ticker" role="marquee" aria-label="Live market ticker">
+    <div class="ticker__track" id="ticker-track">
+      <!-- JS populates this -->
+    </div>
+  </div>
+
+  <!-- ======== NAVIGATION ======== -->
+  <nav class="nav" id="main-nav" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" id="nav-logo">QUICKSTRIKE</a>
+      <div class="nav__links" id="nav-links">
+        <a href="index.html#challenges" class="nav__link">Challenges</a>
+        <a href="pricing.html#pricing" class="nav__link">Pricing</a>
+        <a href="index.html#rules" class="nav__link">Rules</a>
+        <a href="news.html" class="nav__link nav__link--active">Economic Calendar</a>
+      </div>
+      <div class="nav__actions" id="nav-actions">
+        <a href="login.html" class="btn btn--outline" id="login-btn">Login</a>
+        <a href="pricing.html#pricing" class="btn btn--primary" id="join-btn">Join Challenge</a>
+      </div>
+      <button class="nav__toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ======== MAIN CONTENT ======== -->
+  <main class="main">
+    <div class="news-container">
+      <header class="news-header reveal">
+        <div>
+          <h1 class="hero__title">News <span class="text-primary">Factory</span></h1>
+          <p class="hero__sub">High-precision economic data and market-moving events. Stay ahead of the volatility.</p>
+        </div>
+        <div class="impact-legend">
+          <div class="impact-item"><span class="impact-dot impact--high"></span> High Impact</div>
+          <div class="impact-item"><span class="impact-dot impact--med"></span> Medium Impact</div>
+          <div class="impact-item"><span class="impact-dot impact--low"></span> Low Impact</div>
+        </div>
+      </header>
+
+      <div class="calendar-wrap reveal">
+        <!-- TradingView Economic Calendar Widget BEGIN -->
+        <div class="tradingview-widget-container" style="height: 100%; width: 100%;">
+          <div class="tradingview-widget-container__widget" style="height: 100%; width: 100%;"></div>
+          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-events.js" async>
+          {
+            "colorTheme": "dark",
+            "isTransparent": true,
+            "width": "100%",
+            "height": "800",
+            "locale": "en",
+            "importanceFilter": "-1,0,1",
+            "currencyFilter": "USD,EUR,GBP,JPY,AUD,CAD,CHF,NZD",
+            "showTitle": false
+          }
+          </script>
+        </div>
+        <!-- TradingView Economic Calendar Widget END -->
+      </div>
+    </div>
+  </main>
+
+  <!-- ======== FOOTER ======== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">QUICKSTRIKE CAPITAL</div>
+        <div class="footer__links">
+          <a href="#" class="footer__link">Terms</a>
+          <a href="#" class="footer__link">Privacy</a>
+          <a href="#" class="footer__link">Risk Disclosure</a>
+          <a href="#" class="footer__link">Status</a>
+        </div>
+      </div>
+      <p class="footer__copy">&copy; 2024 QUICKSTRIKE CAPITAL. HIGH-RISK INVESTMENT WARNING: Trading derivatives carries a high level of risk to your capital.</p>
+    </div>
+  </footer>
+
+  <!-- ======== THEME TOGGLE ======== -->
+  <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+    <span id="theme-icon">🌙</span>
+  </button>
+
+  <script src="app.js"></script>
+  <script>
+    // Ensure the widget theme matches the current theme
+    const observer = new MutationObserver(() => {
+      const theme = document.documentElement.getAttribute('data-theme');
+      const widget = document.querySelector('.tradingview-widget-container__widget');
+      if (widget) {
+        // TradingView widgets usually need a reload or specific configuration for dynamic theme switching
+        // Since it's an iframe, we might need to re-inject the script or use their API if available.
+        // For now, it defaults to dark which matches the user's initial preference.
+      }
+    });
+    observer.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+  </script>
+</body>
+</html>

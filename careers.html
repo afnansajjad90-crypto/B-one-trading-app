@@ -1,0 +1,201 @@
+<html><head><meta charset="utf-8"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "primary": "#705d00",
+          "primary-container": "#ffd700",
+          "on-primary-container": "#705e00",
+          "surface": "#f9f9f9",
+          "on-surface": "#1a1c1c",
+          "on-surface-variant": "#4d4732",
+          "outline": "#7e775f",
+          "background": "#f9f9f9"
+        },
+        "fontFamily": {
+          "space-grotesk": ["Space Grotesk"],
+          "inter": ["Inter"]
+        }
+      }
+    }
+  }
+</script>
+<style>
+  .glass-card {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(20px);
+    border: 1px solid #E0E0E0;
+  }
+  .dark .glass-card {
+    background: rgba(0, 0, 0, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+</style>
+</head>
+<body class="bg-slate-50 dark:bg-black font-inter text-on-surface dark:text-white">
+  <!-- Navbar -->
+  <nav class="bg-white/80 dark:bg-black/80 backdrop-blur-lg flex justify-between items-center w-full px-6 py-4 fixed top-0 z-50 border-b border-slate-200 dark:border-slate-800">
+    <div class="text-2xl font-black text-slate-900 dark:text-white italic font-space-grotesk tracking-tighter uppercase">QUICKSTRIKE <span class="text-primary italic font-light lowercase">Careers</span></div>
+    <div class="hidden md:flex gap-8 items-center">
+      <a class="font-space-grotesk tracking-tighter uppercase font-bold text-slate-500 hover:text-primary transition-colors" href="code.html">Back to Platform</a>
+    </div>
+    <div id="join-team-nav-container" class="flex items-center transition-all duration-500 ease-in-out">
+      <button id="btn-join-nav" class="font-space-grotesk tracking-tighter uppercase font-bold px-6 py-2 bg-primary-container text-on-primary-container hover:bg-primary transition-all active:scale-95 whitespace-nowrap z-10">
+        Join the Team
+      </button>
+      <a id="btn-apply-nav" href="https://forms.google.com" target="_blank" class="w-0 opacity-0 font-space-grotesk tracking-tighter uppercase font-bold py-2 bg-slate-900 text-white hover:bg-primary transition-all duration-500 ease-in-out text-center whitespace-nowrap overflow-hidden transform translate-x-[-10px]">
+        Apply Now
+      </a>
+    </div>
+  </nav>
+
+  <style>
+    #join-team-nav-container.expanded #btn-apply-nav {
+      width: 140px;
+      opacity: 1;
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+      margin-left: 0.5rem;
+      transform: translateX(0);
+    }
+    #join-team-nav-container.expanded #btn-join-nav {
+      background-color: #1a1c1c;
+      color: white;
+      border-color: #1a1c1c;
+    }
+  </style>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const joinContainer = document.getElementById('join-team-nav-container');
+      const joinBtn = document.getElementById('btn-join-nav');
+      
+      joinBtn.addEventListener('click', (e) => {
+        // Toggle the expansion
+        joinContainer.classList.toggle('expanded');
+        
+        // Change text based on state for better UX
+        if (joinContainer.classList.contains('expanded')) {
+          joinBtn.textContent = 'CLOSE';
+        } else {
+          joinBtn.textContent = 'JOIN THE TEAM';
+        }
+      });
+    });
+  </script>
+
+
+  <main class="max-w-[1440px] mx-auto px-12 pt-32 pb-24">
+    <!-- Hero -->
+    <header class="mb-24 max-w-4xl">
+      <h1 class="font-space-grotesk text-6xl font-bold mb-6 uppercase tracking-tight">Shape the Future of <span class="text-primary italic">Trading</span></h1>
+      <p class="text-xl text-on-surface-variant dark:text-slate-400 max-w-2xl leading-relaxed">
+        We are looking for elite thinkers, risk managers, and engineers to build the next generation of institutional trading technology.
+      </p>
+    </header>
+
+    <!-- Culture Section -->
+    <section class="mb-32">
+      <h2 class="font-space-grotesk text-3xl font-bold uppercase mb-12 border-l-4 border-primary pl-6">Our Culture</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="glass-card p-10">
+          <span class="material-symbols-outlined text-primary text-4xl mb-6">bolt</span>
+          <h3 class="text-xl font-bold uppercase mb-4 font-space-grotesk">Rapid Innovation</h3>
+          <p class="text-on-surface-variant dark:text-slate-400">We move fast and break traditional barriers. If you have an idea, you have the autonomy to execute it.</p>
+        </div>
+        <div class="glass-card p-10">
+          <span class="material-symbols-outlined text-primary text-4xl mb-6">verified_user</span>
+          <h3 class="text-xl font-bold uppercase mb-4 font-space-grotesk">Radical Integrity</h3>
+          <p class="text-on-surface-variant dark:text-slate-400">Trust is our currency. We operate with absolute transparency and institutional-grade ethics.</p>
+        </div>
+        <div class="glass-card p-10">
+          <span class="material-symbols-outlined text-primary text-4xl mb-6">groups</span>
+          <h3 class="text-xl font-bold uppercase mb-4 font-space-grotesk">Elite Global Team</h3>
+          <p class="text-on-surface-variant dark:text-slate-400">Work with the best in the world. Our team is distributed across 15+ countries, united by a passion for the markets.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Available Positions -->
+    <section class="mb-32">
+      <h2 class="font-space-grotesk text-3xl font-bold uppercase mb-12 border-l-4 border-primary pl-6">Available Positions</h2>
+      <div class="space-y-4">
+        <div class="glass-card p-8 flex justify-between items-center group hover:border-primary transition-all">
+          <div>
+            <h4 class="text-xl font-bold font-space-grotesk uppercase">Lead Quant Developer</h4>
+            <p class="text-sm text-on-surface-variant dark:text-slate-500 uppercase tracking-widest mt-1">Remote / Full-Time / Engineering</p>
+          </div>
+          <button class="px-6 py-2 border-2 border-slate-900 dark:border-white uppercase font-bold text-xs hover:bg-slate-900 dark:hover:bg-white hover:text-white dark:hover:text-black transition-all">View Role</button>
+        </div>
+        <div class="glass-card p-8 flex justify-between items-center group hover:border-primary transition-all">
+          <div>
+            <h4 class="text-xl font-bold font-space-grotesk uppercase">Senior Risk Analyst</h4>
+            <p class="text-sm text-on-surface-variant dark:text-slate-500 uppercase tracking-widest mt-1">London / Hybrid / Operations</p>
+          </div>
+          <button class="px-6 py-2 border-2 border-slate-900 dark:border-white uppercase font-bold text-xs hover:bg-slate-900 dark:hover:bg-white hover:text-white dark:hover:text-black transition-all">View Role</button>
+        </div>
+        <div class="glass-card p-8 flex justify-between items-center group hover:border-primary transition-all">
+          <div>
+            <h4 class="text-xl font-bold font-space-grotesk uppercase">Full-Stack UX Designer</h4>
+            <p class="text-sm text-on-surface-variant dark:text-slate-500 uppercase tracking-widest mt-1">Remote / Full-Time / Product</p>
+          </div>
+          <button class="px-6 py-2 border-2 border-slate-900 dark:border-white uppercase font-bold text-xs hover:bg-slate-900 dark:hover:bg-white hover:text-white dark:hover:text-black transition-all">View Role</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Apply Now Form -->
+    <section class="glass-card p-16 max-w-3xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="font-space-grotesk text-4xl font-black uppercase mb-4">Apply Now</h2>
+        <p class="text-on-surface-variant dark:text-slate-400 uppercase tracking-widest text-xs">Join the Quickstrike Elite</p>
+      </div>
+      <form class="space-y-6" onsubmit="event.preventDefault(); alert('Application submitted! Our recruitment team will be in touch.');">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div>
+            <label class="block text-[10px] font-bold uppercase mb-2">Full Name</label>
+            <input type="text" class="w-full bg-slate-100 dark:bg-white/5 border border-outline/20 p-4 outline-none focus:border-primary" placeholder="John Doe">
+          </div>
+          <div>
+            <label class="block text-[10px] font-bold uppercase mb-2">Email Address</label>
+            <input type="email" class="w-full bg-slate-100 dark:bg-white/5 border border-outline/20 p-4 outline-none focus:border-primary" placeholder="john@example.com">
+          </div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div>
+            <label class="block text-[10px] font-bold uppercase mb-2">Phone Number</label>
+            <input type="tel" required class="w-full bg-slate-100 dark:bg-white/5 border border-outline/20 p-4 outline-none focus:border-primary" placeholder="+1 (555) 000-0000">
+          </div>
+          <div>
+            <label class="block text-[10px] font-bold uppercase mb-2">Portfolio / LinkedIn URL</label>
+            <input type="url" required class="w-full bg-slate-100 dark:bg-white/5 border border-outline/20 p-4 outline-none focus:border-primary" placeholder="https://...">
+          </div>
+        </div>
+        <div>
+          <label class="block text-[10px] font-bold uppercase mb-2">Upload Resume (PDF)</label>
+          <div class="relative">
+            <input type="file" required class="absolute inset-0 w-full h-full opacity-0 cursor-pointer" id="resume-upload">
+            <div class="w-full bg-slate-100 dark:bg-white/5 border border-dashed border-outline/40 p-8 text-center hover:border-primary transition-all">
+              <span class="material-symbols-outlined text-primary mb-2">upload_file</span>
+              <p class="text-xs text-on-surface-variant">Click to upload or drag and drop</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <label class="block text-[10px] font-bold uppercase mb-2">Why Quickstrike?</label>
+          <textarea required class="w-full bg-slate-100 dark:bg-white/5 border border-outline/20 p-4 h-32 outline-none focus:border-primary" placeholder="Tell us what drives you..."></textarea>
+        </div>
+        <button class="w-full py-5 bg-primary-container text-on-primary-container font-bold uppercase tracking-widest hover:bg-primary transition-all">Submit Application</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="bg-slate-900 dark:bg-black p-12 text-center border-t border-slate-800">
+    <p class="text-xs text-slate-500 uppercase tracking-[0.2em]">© 2024 QUICKSTRIKE CAPITAL - ELITE RECRUITMENT UNIT</p>
+  </footer>
+</body></html>
